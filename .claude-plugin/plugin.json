@@ -1,6 +1,7 @@
 {
   "name": "hello-world-plugin",
-  "description": "A simple hello world plugin for learning",
+  "displayName": "Hello World Plugin",
+  "description": "A simple hello world plugin that adds a /hello command to say hello with creative greetings, current date, and random programming jokes.",
   "version": "1.0.0",
   "author": "Claude Student",
   "license": "MIT",
@@ -9,19 +10,31 @@
     "type": "git",
     "url": "https://github.com/yourname/hello-world-plugin.git"
   },
-  "keywords": ["hello", "example", "learning", "demo"],
-  "categories": ["utilities", "fun"],
-  "marketplace": {
-    "listed": true,
-    "icon": "👋",
-    "screenshots": [],
-    "tags": ["beginner", "example"]
+  "bugs": {
+    "url": "https://github.com/yourname/hello-world-plugin/issues"
   },
+  "keywords": [
+    "hello",
+    "example",
+    "learning",
+    "demo",
+    "greeting",
+    "beginner"
+  ],
+  "categories": [
+    "utilities",
+    "fun"
+  ],
+  "icon": "👋",
   "commands": [
     {
       "name": "hello",
-      "description": "Say hello in a creative and fun way with a programming joke"
+      "description": "Say hello in a creative and fun way with a programming joke",
+      "shortcut": "/hello"
     }
+  ],
+  "activationEvents": [
+    "onCommand:hello"
   ],
   "minClaudeCodeVersion": "1.0.0"
 }
