@@ -2,5 +2,26 @@
   "name": "hello-world-plugin",
   "description": "A simple hello world plugin for learning",
   "version": "1.0.0",
-  "author": "Claude Student"
+  "author": "Claude Student",
+  "license": "MIT",
+  "homepage": "https://github.com/yourname/hello-world-plugin",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourname/hello-world-plugin.git"
+  },
+  "keywords": ["hello", "example", "learning", "demo"],
+  "categories": ["utilities", "fun"],
+  "marketplace": {
+    "listed": true,
+    "icon": "👋",
+    "screenshots": [],
+    "tags": ["beginner", "example"]
+  },
+  "commands": [
+    {
+      "name": "hello",
+      "description": "Say hello in a creative and fun way with a programming joke"
+    }
+  ],
+  "minClaudeCodeVersion": "1.0.0"
 }
