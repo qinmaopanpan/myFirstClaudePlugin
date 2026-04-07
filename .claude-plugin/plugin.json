@@ -3,15 +3,15 @@
   "displayName": "Hello World Plugin",
   "description": "A simple hello world plugin that adds a /hello command to say hello with creative greetings, current date, and random programming jokes.",
   "version": "1.0.0",
-  "author": "Claude Student",
+  "author": "qinmaopanpan",
   "license": "MIT",
-  "homepage": "https://github.com/yourname/hello-world-plugin",
+  "homepage": "https://github.com/qinmaopanpan/myFirstClaudePlugin",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourname/hello-world-plugin.git"
+    "url": "https://github.com/qinmaopanpan/myFirstClaudePlugin.git"
   },
   "bugs": {
-    "url": "https://github.com/yourname/hello-world-plugin/issues"
+    "url": "https://github.com/qinmaopanpan/myFirstClaudePlugin/issues"
   },
   "keywords": [
     "hello",

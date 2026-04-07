@@ -12,19 +12,23 @@ A simple plugin that adds a `/hello` command to Claude Code. Perfect for beginne
 
 ## 📦 Installation
 
-### From Marketplace (Recommended)
+### Method 1: Install from GitHub (Recommended)
 
 ```bash
-claude plugin add ~/.claude/plugins/plugins-plus/hello-world-plugin
+claude plugin add git@github.com:qinmaopanpan/myFirstClaudePlugin.git
 ```
 
-Or use the full path to this directory.
-
-### Manual Installation
+Or using HTTPS:
 
 ```bash
-git clone https://github.com/yourname/hello-world-plugin
-claude plugin add ./hello-world-plugin
+claude plugin add https://github.com/qinmaopanpan/myFirstClaudePlugin.git
+```
+
+### Method 2: Install from Local Directory
+
+```bash
+git clone https://github.com/qinmaopanpan/myFirstClaudePlugin.git
+claude plugin add ./myFirstClaudePlugin
 ```
 
 ## 🎯 Usage
@@ -44,9 +48,8 @@ Claude will respond with:
 ## 📁 Plugin Structure
 
 ```
-hello-world-plugin/
+myFirstClaudePlugin/
 ├── .claude-plugin/
-│   ├── marketplace.json    # Marketplace configuration
 │   └── plugin.json         # Plugin manifest
 ├── commands/
 │   └── hello.md           # Command definition and instructions
@@ -57,28 +60,13 @@ hello-world-plugin/
 
 ### File Descriptions
 
-- **marketplace.json** - Configuration for the Claude Code plugin marketplace
 - **plugin.json** - Plugin metadata and command definitions
 - **commands/hello.md** - Instructions for how Claude should handle the `/hello` command
 
 ### Customizing
 
 1. Edit `commands/hello.md` to change how the `/hello` command behaves
-2. Update `plugin.json` to modify plugin metadata
-3. Update `marketplace.json` to change marketplace listing information
-
-## 📤 Publishing
-
-To publish this plugin to the marketplace:
-
-1. Update the following in both `.claude-plugin/marketplace.json` and `.claude-plugin/plugin.json`:
-   - `author` - Your name
-   - `homepage` - Your GitHub repo URL
-   - `repository.url` - Your git repository URL
-
-2. Push to a public GitHub repository
-
-3. Submit via Claude Code marketplace
+2. Update `plugin.json` to modify plugin metadata (name, author, etc.)
 
 ## 📝 License
 
